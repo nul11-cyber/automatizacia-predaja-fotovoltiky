@@ -1,0 +1,1 @@
+# automatizacia-predaja-fotovoltiky
